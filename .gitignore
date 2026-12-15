@@ -21,3 +21,4 @@ firmware/aq_indoor05_06_registration.private.sql
 !firmware/espnow_fan_control/**/aq_indoor*.ino
 !firmware/espnow_fan_control/**/fan_controller.ino
 firmware/espnow_fan_control/**/private_config.h
+*.docx
